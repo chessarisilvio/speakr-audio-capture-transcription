@@ -1,0 +1,4 @@
+python-sounddevice
+pydub
+openai-whisper
+requests
